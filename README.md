@@ -1,6 +1,8 @@
 # TDCopiarHoras
 Extensão do Google Chrome para copiar horas do Time Doctor.
 
+> **Time Doctor 2 (2.timedoctor.com):** a extensão funciona só no Time Doctor Classic. Para a versão nova, use o script do Google Planilhas [TDImportarHoras](https://github.com/diogoan/TDImportarHoras), que busca as horas direto na API do Time Doctor e preenche a planilha.
+
 ## Como Funciona
 Essa extensão do Google Chrome adiciona alguns botões na página Edit Time no site do Time Doctor, possibilitando copiar as horas de entrada e saída da data atual e de múltiplas datas para preencher a planilha de horas (timesheet).
 
